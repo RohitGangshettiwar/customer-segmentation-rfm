@@ -1,0 +1,10 @@
+segment,customers,total_revenue,avg_revenue_per_customer,pct_of_total_revenue
+Champions,1300,12128115.565,9329.32,68.4
+Loyal Customers,698,1886075.405,2702.11,10.6
+At Risk,227,1018866.682,4488.4,5.7
+Potential Loyalists,490,742178.461,1514.65,4.2
+Cannot Lose Them,597,615108.81,1030.33,3.5
+New Customers,443,394638.61,890.83,2.2
+Lost,248,339478.67100000003,1368.87,1.9
+Hibernating,1275,327643.251,256.98,1.8
+Needs Attention,600,291323.723,485.54,1.6

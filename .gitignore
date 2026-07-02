@@ -1,0 +1,8 @@
+# Large raw/intermediate data - regenerate via python/01_load_and_clean.py
+data/raw/*.xlsx
+data/raw/*.zip
+data/processed/transactions_clean.csv
+
+__pycache__/
+*.pyc
+.DS_Store
